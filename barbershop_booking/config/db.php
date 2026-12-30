@@ -1,7 +1,11 @@
 <?php
 $host = 'localhost'; // Ganti jadi 'db' kalau pakai Docker Compose
 $user = 'root';
+<<<<<<< HEAD
+$pass = 'dreamteam1';
+=======
 $pass = '';
+>>>>>>> origin/main
 $db   = 'barbershop_db';
 
 try {
